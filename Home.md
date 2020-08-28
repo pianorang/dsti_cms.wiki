@@ -8,6 +8,9 @@ https://spring.io/tools
 sts lombok 설정
 https://yunyoung1819.tistory.com/95
 
+템플릿 엔진
+http://www.thymeleaf.org
+
 DB 툴
 https://dbeaver.io/download/
 
